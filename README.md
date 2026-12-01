@@ -1,5 +1,11 @@
 # Data Science and Machine Learning — Learning Repository
 
+## Scientific abstract
+
+**Scope and maturity:** Statistical learning · learning scaffold.
+
+Defines a learning framework for data provenance, leakage-safe preprocessing, baseline comparison, out-of-sample evaluation, uncertainty, and reproducibility. The repository specifies scientific evaluation standards for future projects; trained and validated models are not yet established here.
+
 <p align="center"><img src="assets/ml-evidence-pipeline.svg" width="100%" alt="Machine learning evidence pipeline" /></p>
 
 **Current status: learning scaffold.** The visual is a **quality contract for future projects**, not evidence that a model has already been trained or validated here.
