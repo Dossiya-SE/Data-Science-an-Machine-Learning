@@ -6,19 +6,15 @@
 
 Defines a learning framework for data provenance, leakage-safe preprocessing, baseline comparison, out-of-sample evaluation, uncertainty, and reproducibility. The repository specifies scientific evaluation standards for future projects; trained and validated models are not yet established here.
 
-<p align="center"><img src="assets/ml-evidence-pipeline.svg" width="100%" alt="Machine learning evidence pipeline" /></p>
-
-**Current status: learning scaffold.** The visual is a **quality contract for future projects**, not evidence that a model has already been trained or validated here.
-
 ## Mathematical standard for future work
 
 ```math
 \theta^*=\arg\min_\theta\sum_i \ell(f_\theta(x_i),y_i)+\lambda\Omega(\theta),
 \qquad
-\widehat R_{test}=n_{test}^{-1}\sum_i\ell(f_\theta(x_i),y_i).
+\widehat R_{test}=n_{test}^{-1}\sum_{i\in I_{test}}\ell(f_{\theta^*}(x_i),y_i).
 ```
 
-A mature project must expose:
+Here the first sum uses training observations, and the test index set is held out from model fitting and selection. A mature project must expose:
 
 `data provenance → honest split → leakage-safe preprocessing → baseline → model → out-of-sample metric → uncertainty → sensitivity → bounded interpretation`
 
