@@ -9,14 +9,18 @@ Defines a learning framework for data provenance, leakage-safe preprocessing, ba
 ## Mathematical standard for future work
 
 ```math
-\theta^*=\arg\min_\theta\sum_i \ell(f_\theta(x_i),y_i)+\lambda\Omega(\theta),
+\theta^*\in\arg\min_\theta\sum_{i\in I_{train}} \ell(f_\theta(x_i),y_i)+\lambda\Omega(\theta),
 \qquad
 \widehat R_{test}=n_{test}^{-1}\sum_{i\in I_{test}}\ell(f_{\theta^*}(x_i),y_i).
 ```
 
-Here the first sum uses training observations, and the test index set is held out from model fitting and selection. A mature project must expose:
+The first expression assumes a minimizer exists. Fit preprocessing and choose hyperparameters using training/validation data only; evaluate the selected model once on the held-out test set. For dependent observations, use time- or group-aware splits as appropriate. A mature project must expose:
 
 `data provenance → honest split → leakage-safe preprocessing → baseline → model → out-of-sample metric → uncertainty → sensitivity → bounded interpretation`
+
+## Archived coursework
+
+[`HW-M4.py`](HW-M4.py) implements a 60-year, 20-path Monte Carlo retirement-wealth demonstration using Gaussian annual return shocks and an absorbing zero-wealth stopping rule. It is a simulation, not a trained predictive model. Gaussian simple returns can be below −100%, and the zero-wealth rule can suppress later contributions; these are limitations of the archived assignment assumptions. No empirical calibration or independent execution is claimed.
 
 ## Promotion gate
 
