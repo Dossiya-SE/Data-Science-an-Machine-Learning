@@ -1,0 +1,18 @@
+test,discrepancy,tolerance,passed
+5.1 reconstruction error,0,5.26e-10,true
+5.2 invertible transformation,7.473417450352271e-17,1.424213562373095e-10,true
+5.3 null-space invariance,8.838122444968409e-16,1e-12,true
+5.3 nonzero null-space action,2.220446049250313e-16,1.1123963796102461e-10,true
+5.4 gap 1.0,0,1e-12,true
+5.4 gap 0.001,0,1e-12,true
+5.5 tied orthogonality,3.250341311606298e-16,1.4242135623730953e-10,true
+5.5 tied reconstruction,1.4588189019024588e-16,1.424213562373095e-10,true
+5.6 unit norms,0,1.4242135623730953e-10,true
+5.6 nonorthogonality,0,6.1e-11,true
+5.6 orthonormalization,6.506750111704393e-16,1.4242135623730953e-10,true
+5.6 preserved product,2.119488522092825e-16,1.424213562373095e-10,true
+5.7 covariance,2.4650951625709315e-15,2.4255145919248043e-10,true
+5.8 decorrelation,4.854734489522991e-16,1e-12,true
+5.8 error,0,5.26e-10,true
+5.9 repeated eigenvalues,2.630284103665902e-15,3.2241217326661257e-10,true
+5.9 reconstruction,1.7763568394002505e-15,5.26e-10,true
