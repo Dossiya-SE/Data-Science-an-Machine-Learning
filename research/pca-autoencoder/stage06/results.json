@@ -1,0 +1,707 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "seed": 642
+  },
+  "tasks": {
+    "6.1": {
+      "rows": [
+        {
+          "spectrum": "steep",
+          "k": 1,
+          "error": 0.17525773195876296,
+          "reference": 0.17525773195876287,
+          "evr": 0.8247422680412371,
+          "marginal_gain": 0.8247422680412371
+        },
+        {
+          "spectrum": "steep",
+          "k": 2,
+          "error": 0.04329896907216495,
+          "reference": 0.04329896907216495,
+          "evr": 0.9567010309278351,
+          "marginal_gain": 0.13195876288659794
+        },
+        {
+          "spectrum": "steep",
+          "k": 3,
+          "error": 0.010309278350515472,
+          "reference": 0.010309278350515464,
+          "evr": 0.9896907216494846,
+          "marginal_gain": 0.032989690721649485
+        },
+        {
+          "spectrum": "steep",
+          "k": 4,
+          "error": 0.0020618556701030933,
+          "reference": 0.002061855670103093,
+          "evr": 0.9979381443298969,
+          "marginal_gain": 0.008247422680412371
+        },
+        {
+          "spectrum": "flat",
+          "k": 1,
+          "error": 0.7666666666666666,
+          "reference": 0.7666666666666666,
+          "evr": 0.2333333333333334,
+          "marginal_gain": 0.23333333333333334
+        },
+        {
+          "spectrum": "flat",
+          "k": 2,
+          "error": 0.55,
+          "reference": 0.5499999999999999,
+          "evr": 0.44999999999999996,
+          "marginal_gain": 0.21666666666666667
+        },
+        {
+          "spectrum": "flat",
+          "k": 3,
+          "error": 0.3500000000000001,
+          "reference": 0.35,
+          "evr": 0.6499999999999999,
+          "marginal_gain": 0.2
+        },
+        {
+          "spectrum": "flat",
+          "k": 4,
+          "error": 0.1666666666666667,
+          "reference": 0.16666666666666666,
+          "evr": 0.8333333333333333,
+          "marginal_gain": 0.18333333333333332
+        }
+      ],
+      "min_k_90pct": {
+        "steep": 2,
+        "flat": null
+      }
+    },
+    "6.2": {
+      "epsilon": 0.0001,
+      "rows": [
+        {
+          "gap": 1.0,
+          "projector_error": 9.999999850010245e-05,
+          "exact": 9.999999850000004e-05,
+          "bound": 0.00010001000100010001,
+          "bound_applicable": true
+        },
+        {
+          "gap": 0.1,
+          "projector_error": 0.0009999985000039425,
+          "exact": 0.0009999985000038749,
+          "bound": 0.001001001001001001,
+          "bound_applicable": true
+        },
+        {
+          "gap": 0.01,
+          "projector_error": 0.009998500387383378,
+          "exact": 0.009998500387383164,
+          "bound": 0.0101010101010101,
+          "bound_applicable": true
+        },
+        {
+          "gap": 0.001,
+          "projector_error": 0.09853761796665271,
+          "exact": 0.09853761796664218,
+          "bound": 0.11111111111111112,
+          "bound_applicable": true
+        },
+        {
+          "gap": 0.0003,
+          "projector_error": 0.28978414868829094,
+          "exact": 0.2897841486884301,
+          "bound": 0.5000000000000001,
+          "bound_applicable": true
+        },
+        {
+          "gap": 0.0002,
+          "projector_error": 0.3826834323651152,
+          "exact": 0.3826834323650898,
+          "bound": null,
+          "bound_applicable": false
+        },
+        {
+          "gap": 0.0001,
+          "projector_error": 0.5257311121187747,
+          "exact": 0.5257311121191336,
+          "bound": null,
+          "bound_applicable": false
+        }
+      ],
+      "zero_gap": "nonunique reference; excluded from displacement comparison"
+    },
+    "6.3": {
+      "diagnostic_threshold": 1e-10,
+      "rows": [
+        {
+          "nominal_kappa": 1.0,
+          "actual_kappa": 1.0000000000000002,
+          "operator_residual": 1.2714026111395071e-16,
+          "data_residual": 1.8382561002224247e-16,
+          "flag": false
+        },
+        {
+          "nominal_kappa": 100.0,
+          "actual_kappa": 100.0,
+          "operator_residual": 6.430350667982692e-15,
+          "data_residual": 4.4844503283263295e-15,
+          "flag": false
+        },
+        {
+          "nominal_kappa": 10000.0,
+          "actual_kappa": 9999.99999999652,
+          "operator_residual": 3.606109171805825e-13,
+          "data_residual": 4.545947310850207e-13,
+          "flag": false
+        },
+        {
+          "nominal_kappa": 1000000.0,
+          "actual_kappa": 1000000.0000260319,
+          "operator_residual": 5.1914896395441686e-11,
+          "data_residual": 5.5234576279488966e-11,
+          "flag": false
+        },
+        {
+          "nominal_kappa": 100000000.0,
+          "actual_kappa": 99999999.80865964,
+          "operator_residual": 2.233915847338377e-09,
+          "data_residual": 1.684295043806355e-09,
+          "flag": true
+        },
+        {
+          "nominal_kappa": 10000000000.0,
+          "actual_kappa": 10000000077.929432,
+          "operator_residual": 2.8009973345783805e-07,
+          "data_residual": 2.3325860049018275e-07,
+          "flag": true
+        },
+        {
+          "nominal_kappa": 1000000000000.0,
+          "actual_kappa": 1000012036115.8792,
+          "operator_residual": 4.5318489136459894e-05,
+          "data_residual": 2.8366716799238135e-05,
+          "flag": true
+        }
+      ]
+    },
+    "6.4": {
+      "rows": [
+        {
+          "gap": 1.0,
+          "theta": 0.2617993877991494,
+          "penalty": 0.12499999999999997,
+          "reference": 0.12499999999999997,
+          "curvature": 4.0
+        },
+        {
+          "gap": 1.0,
+          "theta": 0.39269908169872414,
+          "penalty": 0.25,
+          "reference": 0.24999999999999994,
+          "curvature": 4.0
+        },
+        {
+          "gap": 1.0,
+          "theta": 0.7853981633974483,
+          "penalty": 0.5000000000000001,
+          "reference": 0.5,
+          "curvature": 4.0
+        },
+        {
+          "gap": 0.1,
+          "theta": 0.2617993877991494,
+          "penalty": 0.001250000000000001,
+          "reference": 0.00125,
+          "curvature": 0.04000000000000001
+        },
+        {
+          "gap": 0.1,
+          "theta": 0.39269908169872414,
+          "penalty": 0.0025000000000000053,
+          "reference": 0.0025,
+          "curvature": 0.04000000000000001
+        },
+        {
+          "gap": 0.1,
+          "theta": 0.7853981633974483,
+          "penalty": 0.00500000000000001,
+          "reference": 0.005000000000000001,
+          "curvature": 0.04000000000000001
+        },
+        {
+          "gap": 0.01,
+          "theta": 0.2617993877991494,
+          "penalty": 1.2500000000000178e-05,
+          "reference": 1.2499999999999997e-05,
+          "curvature": 0.0004
+        },
+        {
+          "gap": 0.01,
+          "theta": 0.39269908169872414,
+          "penalty": 2.499999999999974e-05,
+          "reference": 2.4999999999999994e-05,
+          "curvature": 0.0004
+        },
+        {
+          "gap": 0.01,
+          "theta": 0.7853981633974483,
+          "penalty": 5.0000000000000294e-05,
+          "reference": 5e-05,
+          "curvature": 0.0004
+        },
+        {
+          "gap": 0.001,
+          "theta": 0.2617993877991494,
+          "penalty": 1.2499999999998795e-07,
+          "reference": 1.2499999999999997e-07,
+          "curvature": 4e-06
+        },
+        {
+          "gap": 0.001,
+          "theta": 0.39269908169872414,
+          "penalty": 2.4999999999993074e-07,
+          "reference": 2.4999999999999994e-07,
+          "curvature": 4e-06
+        },
+        {
+          "gap": 0.001,
+          "theta": 0.7853981633974483,
+          "penalty": 4.999999999999103e-07,
+          "reference": 5e-07,
+          "curvature": 4e-06
+        },
+        {
+          "gap": 0.0001,
+          "theta": 0.2617993877991494,
+          "penalty": 1.2500000000012751e-09,
+          "reference": 1.2499999999999998e-09,
+          "curvature": 4e-08
+        },
+        {
+          "gap": 0.0001,
+          "theta": 0.39269908169872414,
+          "penalty": 2.4999999999985277e-09,
+          "reference": 2.4999999999999996e-09,
+          "curvature": 4e-08
+        },
+        {
+          "gap": 0.0001,
+          "theta": 0.7853981633974483,
+          "penalty": 5.000000000000928e-09,
+          "reference": 5e-09,
+          "curvature": 4e-08
+        },
+        {
+          "gap": 1e-06,
+          "theta": 0.2617993877991494,
+          "penalty": 1.249999999949359e-13,
+          "reference": 1.2499999999999997e-13,
+          "curvature": 4e-12
+        },
+        {
+          "gap": 1e-06,
+          "theta": 0.39269908169872414,
+          "penalty": 2.49999999989321e-13,
+          "reference": 2.4999999999999994e-13,
+          "curvature": 4e-12
+        },
+        {
+          "gap": 1e-06,
+          "theta": 0.7853981633974483,
+          "penalty": 4.999999999380265e-13,
+          "reference": 5e-13,
+          "curvature": 4e-12
+        }
+      ]
+    },
+    "6.5": {
+      "prediction": {
+        "evr": 0.9900990099009901,
+        "risk_high": 1.0,
+        "risk_low": 0.0
+      },
+      "dependence": {
+        "covariance": 0.0,
+        "joint": 0.2,
+        "product_of_marginals": 0.04000000000000001
+      },
+      "stationary_point": {
+        "J0": 0.9999999999999996,
+        "J_at_t_0.5": 0.5814432989690721,
+        "Jmin": 0.04329896907216495,
+        "gradients_zero": "analytical first-variation argument"
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "6.1 steep centering",
+      "error": 2.300896814720666e-17,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "6.1 steep k=1",
+      "error": 8.326672684688674e-17,
+      "tolerance": 1.8525773195876287e-11,
+      "passed": true
+    },
+    {
+      "name": "6.1 steep k=2",
+      "error": 0.0,
+      "tolerance": 5.3298969072164945e-12,
+      "passed": true
+    },
+    {
+      "name": "6.1 steep k=3",
+      "error": 8.673617379884035e-18,
+      "tolerance": 2.0309278350515467e-12,
+      "passed": true
+    },
+    {
+      "name": "6.1 steep k=4",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1.2061855670103093e-12,
+      "passed": true
+    },
+    {
+      "name": "6.1 steep decreasing error",
+      "passed": true
+    },
+    {
+      "name": "6.1 flat centering",
+      "error": 2.261063419367737e-17,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "6.1 flat k=1",
+      "error": 0.0,
+      "tolerance": 7.766666666666666e-11,
+      "passed": true
+    },
+    {
+      "name": "6.1 flat k=2",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 5.6e-11,
+      "passed": true
+    },
+    {
+      "name": "6.1 flat k=3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 3.6000000000000005e-11,
+      "passed": true
+    },
+    {
+      "name": "6.1 flat k=4",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1.7666666666666667e-11,
+      "passed": true
+    },
+    {
+      "name": "6.1 flat decreasing error",
+      "passed": true
+    },
+    {
+      "name": "6.2 fixed perturbation norm",
+      "error": 0.0,
+      "tolerance": 1.01e-12,
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=1.0",
+      "error": 1.0241644771841196e-16,
+      "tolerance": 1.00999999985e-12,
+      "passed": true
+    },
+    {
+      "name": "6.2 bound delta=1.0",
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.1",
+      "error": 6.765421556309548e-17,
+      "tolerance": 1.0999998500003874e-12,
+      "passed": true
+    },
+    {
+      "name": "6.2 bound delta=0.1",
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.01",
+      "error": 2.1337098754514727e-16,
+      "tolerance": 1.9998500387383167e-12,
+      "passed": true
+    },
+    {
+      "name": "6.2 bound delta=0.01",
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.001",
+      "error": 1.0533240946131173e-14,
+      "tolerance": 1.0853761796664218e-11,
+      "passed": true
+    },
+    {
+      "name": "6.2 bound delta=0.001",
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.0003",
+      "error": 1.3916645613676337e-13,
+      "tolerance": 2.9978414868843016e-11,
+      "passed": true
+    },
+    {
+      "name": "6.2 bound delta=0.0003",
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.0002",
+      "error": 2.5424107263916085e-14,
+      "tolerance": 3.9268343236508984e-11,
+      "passed": true
+    },
+    {
+      "name": "6.2 exact angle delta=0.0001",
+      "error": 3.589351038613131e-13,
+      "tolerance": 5.357311121191337e-11,
+      "passed": true
+    },
+    {
+      "name": "6.2 ordered displacements for fixed direction",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=1.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=1.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=100.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=100.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=10000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=10000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=1000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=1000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=100000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=100000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=10000000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=10000000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 finite kappa=1000000000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 prescribed conditioning kappa=1000000000000.0",
+      "passed": true
+    },
+    {
+      "name": "6.3 well-conditioned control",
+      "passed": true
+    },
+    {
+      "name": "6.3 numerical loss demonstrated",
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1.0 theta=0.261799",
+      "error": 0.0,
+      "tolerance": 1.2499999999999998e-09,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1.0 theta=0.392699",
+      "error": 5.551115123125783e-17,
+      "tolerance": 2.4999999999999996e-09,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1.0 theta=0.785398",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 5e-09,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.1 theta=0.261799",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1.25000000000001e-11,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.1 theta=0.392699",
+      "error": 5.204170427930421e-18,
+      "tolerance": 2.50000000000001e-11,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.1 theta=0.785398",
+      "error": 8.673617379884035e-18,
+      "tolerance": 5.0000000000000105e-11,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.01 theta=0.261799",
+      "error": 1.8126505071242027e-19,
+      "tolerance": 1.2500000000009996e-13,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.01 theta=0.392699",
+      "error": 2.541098841762901e-19,
+      "tolerance": 2.5000000000009996e-13,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.01 theta=0.785398",
+      "error": 2.913793338554793e-19,
+      "tolerance": 5.000000000001e-13,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.001 theta=0.261799",
+      "error": 1.2017279939170386e-20,
+      "tolerance": 1.2500000000999998e-15,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.001 theta=0.392699",
+      "error": 6.919200387883566e-20,
+      "tolerance": 2.5000000000999996e-15,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.001 theta=0.785398",
+      "error": 8.967961329054905e-20,
+      "tolerance": 5.0000000001e-15,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.0001 theta=0.261799",
+      "error": 1.2753057094036304e-21,
+      "tolerance": 1.2500000099999999e-17,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.0001 theta=0.392699",
+      "error": 1.4719679000381127e-21,
+      "tolerance": 2.5000000099999995e-17,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=0.0001 theta=0.785398",
+      "error": 9.28096647284497e-22,
+      "tolerance": 5.000000010000001e-17,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1e-06 theta=0.261799",
+      "error": 5.064083114735423e-24,
+      "tolerance": 1.2500999999999997e-21,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1e-06 theta=0.392699",
+      "error": 1.067892998083443e-23,
+      "tolerance": 2.5000999999999995e-21,
+      "passed": true
+    },
+    {
+      "name": "6.4 gap=1e-06 theta=0.785398",
+      "error": 6.19735185593379e-23,
+      "tolerance": 5.000099999999999e-21,
+      "passed": true
+    },
+    {
+      "name": "6.5 reconstruction EVR",
+      "error": 0.0,
+      "tolerance": 1.0000990099009901e-10,
+      "passed": true
+    },
+    {
+      "name": "6.5 high variance conditional risk",
+      "error": 0.0,
+      "tolerance": 1.01e-10,
+      "passed": true
+    },
+    {
+      "name": "6.5 low variance conditional risk",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "6.5 zero covariance",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "6.5 joint probability",
+      "error": 0.0,
+      "tolerance": 2.1000000000000002e-11,
+      "passed": true
+    },
+    {
+      "name": "6.5 product of marginals",
+      "error": 6.938893903907228e-18,
+      "tolerance": 5e-12,
+      "passed": true
+    },
+    {
+      "name": "6.5 dependence",
+      "passed": true
+    },
+    {
+      "name": "6.5 stationary descent path",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 4.285567010309278e-11,
+      "passed": true
+    },
+    {
+      "name": "6.5 stationary point suboptimal",
+      "passed": true
+    }
+  ],
+  "acceptance": {
+    "passed": 69,
+    "total": 69,
+    "failed": []
+  }
+}
